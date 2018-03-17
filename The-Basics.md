@@ -36,31 +36,31 @@ Other parameters you can set (or leave as the default values shown here)
 
 At this point, we can find the period
 
-   period=oot.findPeriod(planet)
+    period=oot.findPeriod(planet)
 
 and define a series of times at which to calculate the profiles
 
-   ts=np.linspace(-period/2,period/2,1000)
+    ts=np.linspace(-period/2,period/2,1000)
 
 We can then calculate the fractional change in the stars light (delta)
 
-   delta=oot.deltaSum(ts,planet)
+    delta=oot.deltaSum(ts,planet)
 
 which is the sum of the effect of tides, beaming and reflections. We could also find the individual contribution of tides beaming and reflections to this signal
 
-   tides=oot.deltaTides(ts,planet)
-   beaming=oot.deltaBeam(ts,planet)
-   reflections=oot.deltaReflect(ts,planet)
+    tides=oot.deltaTides(ts,planet)
+    beaming=oot.deltaBeam(ts,planet)
+    reflections=oot.deltaReflect(ts,planet)
 
 and voila! (the rest is just to make the plot)
 
-   deltaPlot=plt.gca()
-   deltaPlot.plot(ts,1e6*delta,c='k',lw=4)
-   deltaPlot.plot(ts,1e6*tides,c='darkred',lw=3)
-   deltaPlot.plot(ts,1e6*beaming,c='red',lw=3)
-   deltaPlot.plot(ts,1e6*reflections,c='orange',lw=3)
-   deltaPlot.set_xlabel('time, relative to periapse (days)')
-   deltaPlot.set_ylabel(r'$\delta$ (ppm)')
-   plt.show()
+    deltaPlot=plt.gca()
+    deltaPlot.plot(ts,1e6*delta,c='k',lw=4)
+    deltaPlot.plot(ts,1e6*tides,c='darkred',lw=3)
+    deltaPlot.plot(ts,1e6*beaming,c='red',lw=3)
+    deltaPlot.plot(ts,1e6*reflections,c='orange',lw=3)
+    deltaPlot.set_xlabel('time, relative to periapse (days)')
+    deltaPlot.set_ylabel(r'$\delta$ (ppm)')
+    plt.show()
 
 
