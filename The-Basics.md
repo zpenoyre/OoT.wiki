@@ -63,4 +63,4 @@ and voila! (the rest is just to make the plot)
     deltaPlot.set_ylabel(r'$\delta$ (ppm)')
     plt.show()
 
-
+![example plot in repo](https://github.com/zpenoyre/OoT/blob/master/examplePlot.png)
