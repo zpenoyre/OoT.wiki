@@ -32,7 +32,7 @@ Other parameters you can set (or leave as the default values shown here)
     planet.Ag=0.1 # geometric albedo
     planet.beta=1 # parameter governing stellar response to tides
 
-## Calculating profiles
+## Calculating light curves
 
 At this point, we can find the period
 
@@ -64,3 +64,17 @@ and voila! (the rest is just to make the plot)
     plt.show()
 
 ![example plot in repo](https://github.com/zpenoyre/OoT/blob/master/examplePlot.png)
+
+## Calculating radial velocities
+
+In much the same way we can find the radial velocities due to the barycentric motion of the star:
+
+    vOrbit=oot.vOrbit(ts,planet)
+
+or the velocity caused by tides:
+
+    vTide=oot.vTide(ts,planet)
+
+or just find the sum:
+
+    vSum=oot.vSum(ts,planet)
