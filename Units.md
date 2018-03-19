@@ -6,19 +6,19 @@ If you'd rather use other units OoT can work in a number of unit systems, which 
 
 To change the time units used:
  
-   oot.setTimeUnits(unit)
+     oot.setTimeUnits(unit)
 
 where _unit_ can be 'days', 'years' or 'seconds'
 
 To change the units the planet's mass and radius are measured in you can use:
 
-   oot.setPlanetUnits(unit)
+     oot.setPlanetUnits(unit)
 
 where _unit_ is 'solar', 'jupiter' or 'earth'.
 
 Finally to change the measure of semi-major axis between solar radii and AU you can use
 
-    oot.setOrbitUnit(unit)
+     oot.setOrbitUnit(unit)
 
 where _unit_ is 'solar' or 'AU'.
 
