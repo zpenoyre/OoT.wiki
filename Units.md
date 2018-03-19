@@ -1,4 +1,4 @@
-##Units
+# Units
 
 OoT's default units are Msun, Rsun and days (this includes the planet mass/radius and the semi-major axis).
 
