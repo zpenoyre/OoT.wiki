@@ -48,7 +48,7 @@ We can then calculate the fractional change in the stars light (delta)
 
 which is the sum of the effect of tides, beaming and reflections. We could also find the individual contribution of tides beaming and reflections to this signal
 
-    tides=oot.deltaTides(ts,planet)
+    tides=oot.deltaTide(ts,planet)
     beaming=oot.deltaBeam(ts,planet)
     reflections=oot.deltaReflect(ts,planet)
 
